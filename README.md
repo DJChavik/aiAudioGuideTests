@@ -20,7 +20,7 @@ cd /c/Develop/GeoGuide/frontend/Ai-geo-guide/tests
 
 git pull origin main
 
-# Скопировать папки сюда (если они лежат уровнем выше)
+# Скопировать папки сюда
 
 cp -r ../Maestro .
 cp -r ../playwright-report .
