@@ -9,7 +9,9 @@ npx playwright test
 # Конкретный тест
 
 npx playwright test --grep "category chip"
-
+//////////////////////////
+git config user.name "DJChavik"
+git config user.email "rrrsvzh7f@private.icloud.com"
 ////////////////////////////////
 
 # Перейти в локальную копию репозитория Чавека
